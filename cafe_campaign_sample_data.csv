@@ -1,0 +1,91 @@
+date,day_of_week,platform_format,campaign,reach,impressions,likes,comments,shares,saves,total_engagements,engagement_rate_pct,profile_visits,event_rsvps
+2025-01-01,Wednesday,Instagram Reels,Weekend Acoustic Night,2026,2559,99,12,18,15,144,7.11,63,10
+2025-01-02,Thursday,Instagram Carousel,Seasonal Cold Brew Launch,2137,2959,80,11,15,13,119,5.57,99,0
+2025-01-03,Friday,Facebook Events,Customer Spotlight,1618,2354,79,8,11,17,115,7.11,110,18
+2025-01-04,Saturday,Instagram Reels,Weekend Acoustic Night,3143,3812,169,21,33,18,241,7.67,186,25
+2025-01-05,Sunday,Instagram Reels,Behind-the-Bar Reel Series,1564,2139,91,11,17,11,130,8.31,49,0
+2025-01-06,Monday,Instagram Carousel,Pastry & Pour Combo,882,1297,24,2,3,5,34,3.85,55,0
+2025-01-07,Tuesday,Instagram Carousel,Pastry & Pour Combo,1695,2120,56,7,8,12,83,4.9,100,0
+2025-01-08,Wednesday,Instagram Carousel,Behind-the-Bar Reel Series,1766,2245,97,12,14,14,137,7.76,75,0
+2025-01-09,Thursday,Instagram Reels,Seasonal Cold Brew Launch,1031,1498,46,5,8,7,66,6.4,39,0
+2025-01-10,Friday,Facebook Events,Behind-the-Bar Reel Series,2205,2709,74,11,14,19,118,5.35,132,21
+2025-01-11,Saturday,Facebook Events,Pastry & Pour Combo,1426,2166,59,8,8,10,85,5.96,51,29
+2025-01-12,Sunday,Facebook Events,Customer Spotlight,920,1205,38,4,5,9,56,6.09,47,8
+2025-01-13,Monday,Instagram Reels,Customer Spotlight,1992,2871,79,7,16,23,125,6.28,117,0
+2025-01-14,Tuesday,Instagram Carousel,Customer Spotlight,961,1418,37,5,7,8,57,5.93,34,0
+2025-01-15,Wednesday,Instagram Carousel,Customer Spotlight,2211,3299,58,7,13,14,92,4.16,137,0
+2025-01-16,Thursday,Instagram Carousel,Weekend Acoustic Night,1357,2006,42,3,7,8,60,4.42,44,32
+2025-01-17,Friday,Instagram Carousel,Seasonal Cold Brew Launch,2622,3938,115,18,24,13,170,6.48,157,0
+2025-01-18,Saturday,Instagram Carousel,Pastry & Pour Combo,2335,3545,111,13,19,20,163,6.98,81,0
+2025-01-19,Sunday,Instagram Carousel,Weekend Acoustic Night,2104,2497,57,8,8,20,93,4.42,68,9
+2025-01-20,Monday,Instagram Stories,Weekend Acoustic Night,1652,2083,37,3,5,9,54,3.27,111,26
+2025-01-21,Tuesday,Facebook Events,Seasonal Cold Brew Launch,1758,2557,55,6,9,14,84,4.78,104,29
+2025-01-22,Wednesday,Instagram Reels,Weekend Acoustic Night,2549,3638,129,12,18,26,185,7.26,131,12
+2025-01-23,Thursday,Facebook Events,Seasonal Cold Brew Launch,1264,1690,43,6,5,8,62,4.91,70,25
+2025-01-24,Friday,Instagram Reels,Weekend Acoustic Night,2391,2956,116,12,19,27,174,7.28,77,20
+2025-01-25,Saturday,Instagram Reels,Behind-the-Bar Reel Series,2542,3800,136,19,27,16,198,7.79,143,0
+2025-01-26,Sunday,Facebook Events,Seasonal Cold Brew Launch,1330,1703,40,4,6,6,56,4.21,79,9
+2025-01-27,Monday,Instagram Reels,Customer Spotlight,2852,3852,146,13,20,25,204,7.15,153,0
+2025-01-28,Tuesday,Instagram Carousel,Behind-the-Bar Reel Series,1001,1501,31,4,4,7,46,4.6,33,0
+2025-01-29,Wednesday,Instagram Stories,Pastry & Pour Combo,954,1342,20,3,3,7,33,3.46,64,0
+2025-01-30,Thursday,Instagram Reels,Weekend Acoustic Night,2777,3863,142,13,25,30,210,7.56,139,12
+2025-01-31,Friday,Instagram Stories,Weekend Acoustic Night,1337,1745,49,6,10,7,72,5.39,75,8
+2025-02-01,Saturday,Instagram Stories,Weekend Acoustic Night,1020,1295,43,5,6,7,61,5.98,42,14
+2025-02-02,Sunday,Instagram Stories,Seasonal Cold Brew Launch,1394,1884,36,5,8,10,59,4.23,44,0
+2025-02-03,Monday,Instagram Stories,Seasonal Cold Brew Launch,1084,1338,44,6,8,9,67,6.18,37,0
+2025-02-04,Tuesday,Instagram Carousel,Customer Spotlight,753,1102,22,2,5,6,35,4.65,46,0
+2025-02-05,Wednesday,Instagram Reels,Pastry & Pour Combo,1760,2484,78,8,14,14,114,6.48,114,0
+2025-02-06,Thursday,Instagram Carousel,Seasonal Cold Brew Launch,1126,1702,42,6,7,13,68,6.04,75,0
+2025-02-07,Friday,Instagram Carousel,Pastry & Pour Combo,1430,2070,33,5,7,8,53,3.71,55,0
+2025-02-08,Saturday,Facebook Events,Pastry & Pour Combo,1706,2489,66,7,10,14,97,5.69,55,32
+2025-02-09,Sunday,Instagram Stories,Pastry & Pour Combo,2102,2766,55,6,11,5,77,3.66,72,0
+2025-02-10,Monday,Instagram Stories,Seasonal Cold Brew Launch,1092,1302,22,2,4,4,32,2.93,37,0
+2025-02-11,Tuesday,Instagram Carousel,Pastry & Pour Combo,778,1105,21,3,4,7,35,4.5,45,0
+2025-02-12,Wednesday,Instagram Carousel,Pastry & Pour Combo,1919,2310,58,9,11,12,90,4.69,80,0
+2025-02-13,Thursday,Instagram Stories,Behind-the-Bar Reel Series,1229,1618,23,2,4,7,36,2.93,83,0
+2025-02-14,Friday,Instagram Carousel,Customer Spotlight,1964,2588,78,12,15,18,123,6.26,84,0
+2025-02-15,Saturday,Facebook Events,Behind-the-Bar Reel Series,1408,1906,42,6,8,5,61,4.33,79,17
+2025-02-16,Sunday,Instagram Stories,Weekend Acoustic Night,1310,1845,35,4,6,12,57,4.35,83,10
+2025-02-17,Monday,Facebook Events,Behind-the-Bar Reel Series,1051,1496,36,4,5,10,55,5.23,60,32
+2025-02-18,Tuesday,Instagram Reels,Behind-the-Bar Reel Series,1796,2226,90,10,20,25,145,8.07,86,0
+2025-02-19,Wednesday,Facebook Events,Customer Spotlight,1977,2733,60,8,10,6,84,4.25,116,24
+2025-02-20,Thursday,Facebook Events,Customer Spotlight,1690,2509,49,5,9,13,76,4.5,102,24
+2025-02-21,Friday,Facebook Events,Seasonal Cold Brew Launch,1606,2135,42,4,6,10,62,3.86,105,10
+2025-02-22,Saturday,Instagram Carousel,Seasonal Cold Brew Launch,1702,2230,70,8,12,16,106,6.23,55,0
+2025-02-23,Sunday,Facebook Events,Behind-the-Bar Reel Series,777,1143,30,3,3,8,44,5.66,34,32
+2025-02-24,Monday,Facebook Events,Behind-the-Bar Reel Series,1924,2759,38,4,6,12,60,3.12,59,18
+2025-02-25,Tuesday,Facebook Events,Seasonal Cold Brew Launch,1744,2603,51,6,10,5,72,4.13,93,29
+2025-02-26,Wednesday,Instagram Reels,Weekend Acoustic Night,2655,3255,112,12,18,29,171,6.44,160,20
+2025-02-27,Thursday,Instagram Stories,Behind-the-Bar Reel Series,1063,1556,27,3,3,8,41,3.86,72,0
+2025-02-28,Friday,Instagram Carousel,Weekend Acoustic Night,980,1407,39,4,6,14,63,6.43,55,26
+2025-03-01,Saturday,Instagram Carousel,Behind-the-Bar Reel Series,1796,2587,63,9,13,15,100,5.57,62,0
+2025-03-02,Sunday,Instagram Carousel,Pastry & Pour Combo,1236,1701,62,6,12,8,88,7.12,46,0
+2025-03-03,Monday,Instagram Carousel,Weekend Acoustic Night,1537,2258,47,4,10,9,70,4.55,94,19
+2025-03-04,Tuesday,Facebook Events,Pastry & Pour Combo,732,989,17,1,3,4,25,3.42,40,34
+2025-03-05,Wednesday,Facebook Events,Seasonal Cold Brew Launch,1663,2061,71,9,13,13,106,6.37,111,32
+2025-03-06,Thursday,Facebook Events,Behind-the-Bar Reel Series,1664,2430,40,6,6,11,63,3.79,79,32
+2025-03-07,Friday,Facebook Events,Customer Spotlight,1945,2517,59,6,10,14,89,4.58,85,16
+2025-03-08,Saturday,Instagram Stories,Pastry & Pour Combo,1429,1956,32,4,6,8,50,3.5,56,0
+2025-03-09,Sunday,Facebook Events,Behind-the-Bar Reel Series,2170,3145,69,7,14,20,110,5.07,91,26
+2025-03-10,Monday,Instagram Stories,Behind-the-Bar Reel Series,1741,2368,24,3,3,7,37,2.13,69,0
+2025-03-11,Tuesday,Instagram Reels,Seasonal Cold Brew Launch,2192,2675,112,16,16,23,167,7.62,84,0
+2025-03-12,Wednesday,Facebook Events,Pastry & Pour Combo,1889,2612,81,9,13,22,125,6.62,110,12
+2025-03-13,Thursday,Instagram Stories,Weekend Acoustic Night,617,844,14,1,2,4,21,3.4,30,8
+2025-03-14,Friday,Instagram Stories,Behind-the-Bar Reel Series,2013,2676,62,7,12,7,88,4.37,92,0
+2025-03-15,Saturday,Instagram Reels,Customer Spotlight,1432,1763,79,12,10,12,113,7.89,57,0
+2025-03-16,Sunday,Facebook Events,Customer Spotlight,1447,2089,31,4,5,9,49,3.39,76,9
+2025-03-17,Monday,Instagram Reels,Seasonal Cold Brew Launch,1764,2240,92,10,18,28,148,8.39,63,0
+2025-03-18,Tuesday,Facebook Events,Behind-the-Bar Reel Series,1750,2238,57,6,11,10,84,4.8,117,33
+2025-03-19,Wednesday,Instagram Carousel,Behind-the-Bar Reel Series,986,1346,46,7,9,6,68,6.9,32,0
+2025-03-20,Thursday,Instagram Carousel,Pastry & Pour Combo,1499,1992,42,4,7,11,64,4.27,71,0
+2025-03-21,Friday,Instagram Reels,Behind-the-Bar Reel Series,2841,3935,137,15,28,41,221,7.78,183,0
+2025-03-22,Saturday,Instagram Reels,Pastry & Pour Combo,1361,1959,73,8,16,14,111,8.16,64,0
+2025-03-23,Sunday,Facebook Events,Weekend Acoustic Night,2241,2909,92,13,20,17,142,6.34,96,30
+2025-03-24,Monday,Facebook Events,Pastry & Pour Combo,1574,2292,35,4,8,7,54,3.43,72,24
+2025-03-25,Tuesday,Instagram Reels,Customer Spotlight,2792,3686,114,13,24,28,179,6.41,153,0
+2025-03-26,Wednesday,Instagram Reels,Seasonal Cold Brew Launch,1993,2723,107,10,23,16,156,7.83,108,0
+2025-03-27,Thursday,Instagram Carousel,Seasonal Cold Brew Launch,1563,2137,49,4,10,10,73,4.67,103,0
+2025-03-28,Friday,Facebook Events,Weekend Acoustic Night,1214,1638,38,6,8,7,59,4.86,48,25
+2025-03-29,Saturday,Instagram Carousel,Behind-the-Bar Reel Series,1548,2311,46,7,9,8,70,4.52,63,0
+2025-03-30,Sunday,Facebook Events,Pastry & Pour Combo,2364,3004,114,14,21,14,163,6.9,152,22
+2025-03-31,Monday,Facebook Events,Pastry & Pour Combo,1401,1916,43,5,6,10,64,4.57,52,30
